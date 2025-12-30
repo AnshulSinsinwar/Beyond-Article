@@ -1,0 +1,29 @@
+{
+  "name": "beyondchats-backend",
+  "version": "1.0.0",
+  "description": "Backend API for BeyondChats article management",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "scrape": "node src/scraper/index.js"
+  },
+  "keywords": [
+    "beyondchats",
+    "api",
+    "articles",
+    "mongodb"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1",
+    "mongoose": "^8.21.0",
+    "puppeteer": "^23.11.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
